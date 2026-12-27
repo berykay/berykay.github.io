@@ -1,0 +1,26 @@
+{
+  "guncel": "2026-12-25",
+  "satirlar": [
+    {
+      "yazi": {
+        "tr": "Yapay zekâ ajanları",
+        "en": "AI agents"
+      },
+      "simge": "robot"
+    },
+    {
+      "yazi": {
+        "tr": "Kişisel asistan uygulaması",
+        "en": "A personal assistant app"
+      },
+      "simge": "asistan"
+    },
+    {
+      "yazi": {
+        "tr": "Plaka okuyan otopark kapısı",
+        "en": "Plate-reading car park gate"
+      },
+      "simge": "otopark"
+    }
+  ]
+}
